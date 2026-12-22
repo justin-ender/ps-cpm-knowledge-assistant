@@ -1,6 +1,6 @@
 # 3. CPM Processes (Miro Boards: Shopfloor Management & Deviation Management)
 
-- **Datenquelle:** Interne Miro Boards des Streams CPM&LR (synchronisiert via n8n-Workflow oder Miro REST API Skript `scripts/fetch_miro_processes.py`).
+- **Datenquelle:** Lokale Zusammenfassung zu internen Miro Boards des Streams CPM&LR; keine automatische Live-Synchronisierung.
 - **Fokus:** Standardisierte Level-3-End-to-End-Prozesse (Haupt- und Nebenprozesse) als Basis für die Lösungsentwicklung auf dem Shopfloor.
 
 ---
@@ -50,6 +50,6 @@ Verantwortliche Arbeitsgruppe: **Working Group Deviation Management (WG DEVI)**
 
 ---
 
-## 3.3 Automatisch synchronisierte Miro-Frames (Platzhalter für n8n / API-Output)
+## 3.3 Miro-Frames
 
-*(Unterhalb dieses Abschnitts hängt das Skript `scripts/fetch_miro_processes.py` bzw. dein n8n-Workflow die direkt aus den Miro-Frames extrahierten Sticky Notes und Prozessschritte an.)*
+Aktuelle Sticky Notes und Prozessschritte aus Miro-Frames sind hier nicht automatisch verfügbar und müssen bei Bedarf ergänzt werden.
